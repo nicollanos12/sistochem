@@ -27,6 +27,7 @@ body {
   background: var(--white);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  text-align: justify;
 }
 img { max-width: 100%; display: block; }
 a { text-decoration: none; color: inherit; }
